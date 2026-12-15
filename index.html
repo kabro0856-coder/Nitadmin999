@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NIT FILM AI — ផ្ទាំងគ្រប់គ្រង Admin ដាច់ដោយឡែក</title>
-  <link rel="apple-touch-icon" sizes="180x180" href="https://nitfilmai-production.up.railway.app/admin-icon.png?v=bunny1" />
-  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <link rel="apple-touch-icon" sizes="180x180" href="https://nitfilmai-production.up.railway.app/apple-touch-icon.png?v=logo1" />
+  <link rel="icon" type="image/png" href="https://nitfilmai-production.up.railway.app/apple-touch-icon.png?v=logo1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="NIT ADMIN" />
@@ -20,37 +20,38 @@
     .btn-red:active { transform: scale(0.96); }
     .inp { background: rgba(0,0,0,0.72); border: 1px solid rgba(255,30,56,0.3); border-radius: 0.75rem; padding: 0.6rem 0.85rem; color: #fff; font-size: 0.85rem; outline: none; width: 100%; }
     .inp:focus { border-color: #ff1e38; }
-    @keyframes bunnyRunInRight {
-      0% { transform: translateX(140px) translateY(0) rotate(8deg); opacity: 0; }
-      30% { opacity: 1; }
-      70% { transform: translateX(12px) translateY(-14px) rotate(-4deg); }
-      100% { transform: translateX(0) translateY(0) rotate(0deg); opacity: 1; }
+    #lightning-canvas { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+    .bg-vignette {
+      position: fixed; inset: 0; z-index: 1; pointer-events: none;
+      background:
+        radial-gradient(circle at 50% 15%, rgba(255, 30, 56, 0.16), transparent 55%),
+        radial-gradient(circle at 15% 85%, rgba(180, 0, 30, 0.12), transparent 45%),
+        radial-gradient(circle at 85% 80%, rgba(255, 45, 70, 0.10), transparent 45%);
     }
-    @keyframes bunnyJump { 0%, 100% { transform: translateY(0); } 45% { transform: translateY(-10px); } }
-    @keyframes waveHello { 0%, 100% { transform: rotate(-16deg); } 50% { transform: rotate(22deg); } }
-    .corner-bunny-run { animation: bunnyRunInRight 1s cubic-bezier(0.22,1,0.36,1) forwards, bunnyJump 1.4s ease-in-out 1s infinite; transform-origin: bottom center; }
-    .arm-wave-hi { transform-origin: 120px 112px; animation: waveHello 0.55s ease-in-out infinite; }
+    .app-wrap { position: relative; z-index: 2; }
+    @keyframes spinCW { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    .neon-border-box { position: relative; border-radius: 1rem; padding: 1.5px; overflow: hidden; background: rgba(255, 30, 56, 0.25); }
+    .neon-border-box::before {
+      content: ""; position: absolute; inset: -120%;
+      background: conic-gradient(from 0deg, transparent 240deg, #ff1e38 295deg, #ff8a96 325deg, #ff1e38 355deg, transparent 360deg);
+      animation: spinCW 4.5s linear infinite; z-index: 0;
+    }
+    .neon-border-inner { position: relative; z-index: 1; border-radius: calc(1rem - 1.5px); background: rgba(18, 9, 13, 0.94); backdrop-filter: blur(14px); }
+    .btn-red { box-shadow: 0 6px 20px -4px rgba(255, 30, 56, 0.5); }
+    .atab { transition: transform 0.15s ease, box-shadow 0.2s ease; }
+    .atab:hover { transform: translateY(-1px); box-shadow: 0 6px 16px -4px rgba(255, 30, 56, 0.4); }
+    .atab:active { transform: scale(0.96); }
   </style>
 </head>
 <body class="p-4 sm:p-6">
-  <div class="max-w-4xl mx-auto space-y-5">
+  <canvas id="lightning-canvas"></canvas>
+  <div class="bg-vignette"></div>
+  <div class="app-wrap max-w-4xl mx-auto space-y-5">
     <header class="flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-2.5">
-        <div class="w-11 h-11 rounded-xl bg-black/80 border border-red-500/60 flex items-center justify-center shadow-lg shadow-red-600/40 overflow-hidden shrink-0">
-          <svg class="w-9 h-9" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <ellipse cx="70" cy="46" rx="14" ry="32" transform="rotate(-8 70 46)" fill="#fff" stroke="#1e293b" stroke-width="4"/>
-            <ellipse cx="70" cy="48" rx="7" ry="20" transform="rotate(-8 70 48)" fill="#ff1e38"/>
-            <ellipse cx="110" cy="46" rx="14" ry="32" transform="rotate(8 110 46)" fill="#fff" stroke="#1e293b" stroke-width="4"/>
-            <ellipse cx="110" cy="48" rx="7" ry="20" transform="rotate(8 110 48)" fill="#ff1e38"/>
-            <ellipse cx="90" cy="100" rx="42" ry="34" fill="#fff" stroke="#1e293b" stroke-width="4"/>
-            <ellipse cx="64" cy="108" rx="7" ry="4.5" fill="#fda4af"/>
-            <ellipse cx="116" cy="108" rx="7" ry="4.5" fill="#fda4af"/>
-            <circle cx="74" cy="98" r="5" fill="#0f172a"/>
-            <circle cx="72.5" cy="96.5" r="1.8" fill="#fff"/>
-            <circle cx="106" cy="98" r="5" fill="#0f172a"/>
-            <circle cx="104.5" cy="96.5" r="1.8" fill="#fff"/>
-            <path d="M84 108 Q90 114 96 108" stroke="#0f172a" stroke-width="3" stroke-linecap="round" fill="none"/>
-          </svg>
+        <div id="adminLogoBox" class="w-11 h-11 rounded-xl bg-red-600/90 border border-red-500/60 flex items-center justify-center font-black text-lg shadow-lg shadow-red-600/40 overflow-hidden shrink-0">
+          <img id="adminHeaderLogoImg" src="https://nitfilmai-production.up.railway.app/apple-touch-icon.png" alt="Logo" class="w-full h-full object-cover" onerror="this.classList.add('hidden'); document.getElementById('adminHeaderLogoFallback').classList.remove('hidden');" />
+          <span id="adminHeaderLogoFallback" class="hidden">A</span>
         </div>
         <div>
           <h1 class="text-lg font-extrabold">NIT FILM AI — <span class="text-red-500">Private Admin</span></h1>
@@ -164,37 +165,7 @@
 
   <div id="toast" class="hidden fixed bottom-5 right-5 px-4 py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-bold shadow-xl"></div>
 
-    <!-- Corner Waving Bunny Mascot -->
-  <div class="fixed bottom-3 right-3 z-40 flex flex-col items-end pointer-events-none select-none">
-    <div class="mb-1 px-2.5 py-1 rounded-full bg-red-600/90 text-white text-[10px] font-bold shadow-lg shadow-red-600/40">សួស្ដី Admin! 👋</div>
-    <svg id="cornerBunnySvg" class="w-16 h-16 sm:w-20 sm:h-20 corner-bunny-run drop-shadow-[0_8px_18px_rgba(255,30,56,0.45)]" viewBox="0 0 180 190" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <ellipse cx="70" cy="40" rx="14" ry="34" transform="rotate(-8 70 40)" fill="#ffffff" stroke="#1e293b" stroke-width="3.5"/>
-      <ellipse cx="70" cy="42" rx="7" ry="22" transform="rotate(-8 70 42)" fill="#ff1e38"/>
-      <ellipse cx="110" cy="40" rx="14" ry="34" transform="rotate(8 110 40)" fill="#ffffff" stroke="#1e293b" stroke-width="3.5"/>
-      <ellipse cx="110" cy="42" rx="7" ry="22" transform="rotate(8 110 42)" fill="#ff1e38"/>
-      <ellipse cx="44" cy="116" rx="18" ry="10" transform="rotate(-25 44 116)" fill="#ffffff" stroke="#1e293b" stroke-width="3.5"/>
-      <g class="arm-wave-hi">
-        <ellipse cx="136" cy="84" rx="12" ry="24" transform="rotate(28 136 84)" fill="#ffffff" stroke="#1e293b" stroke-width="3.5"/>
-        <circle cx="144" cy="67" r="4.5" fill="#fda4af"/>
-      </g>
-      <rect x="56" y="102" width="68" height="62" rx="30" fill="#ffffff" stroke="#1e293b" stroke-width="3.5"/>
-      <rect x="66" y="122" width="48" height="18" rx="6" fill="#ff1e38"/>
-      <text x="90" y="134" text-anchor="middle" fill="#ffffff" font-size="8.5" font-weight="800" font-family="Inter, sans-serif">NIT ADMIN</text>
-      <rect x="64" y="156" width="18" height="22" rx="8" fill="#ffffff" stroke="#1e293b" stroke-width="3.5"/>
-      <rect x="98" y="156" width="18" height="22" rx="8" fill="#ffffff" stroke="#1e293b" stroke-width="3.5"/>
-      <ellipse cx="90" cy="84" rx="40" ry="33" fill="#ffffff" stroke="#1e293b" stroke-width="3.5"/>
-      <ellipse cx="64" cy="92" rx="7" ry="4.5" fill="#fda4af"/>
-      <ellipse cx="116" cy="92" rx="7" ry="4.5" fill="#fda4af"/>
-      <circle cx="74" cy="82" r="5" fill="#0f172a"/>
-      <circle cx="72.5" cy="80.5" r="1.8" fill="#ffffff"/>
-      <circle cx="106" cy="82" r="5" fill="#0f172a"/>
-      <circle cx="104.5" cy="80.5" r="1.8" fill="#ffffff"/>
-      <path d="M87 88 Q90 91 93 88" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>
-      <path d="M83 93 Q90 99 97 93" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round" fill="none"/>
-    </svg>
-  </div>
-
-<script>
+  <script>
     let API_BASE = 'https://nitfilmai-production.up.railway.app';
     let ADMIN_PWD = '';
 
@@ -288,7 +259,7 @@
       document.getElementById('setPackages').value = s.packages_json || '';
       
       
-      if (s.logo_url && s.logo_url !== '/static/logo.png') { const lg = document.getElementById('previewLogo'); lg.src = s.logo_url.startsWith('http') ? s.logo_url : API_BASE + s.logo_url; lg.classList.remove('hidden'); }
+      if (s.logo_url && s.logo_url !== '/static/logo.png') { const lgUrl = s.logo_url.startsWith('http') ? s.logo_url : API_BASE + s.logo_url; const hImg = document.getElementById('adminHeaderLogoImg'); if (hImg) { hImg.src = lgUrl; hImg.classList.remove('hidden'); const fb = document.getElementById('adminHeaderLogoFallback'); if (fb) fb.classList.add('hidden'); } const lg = document.getElementById('previewLogo'); lg.src = s.logo_url.startsWith('http') ? s.logo_url : API_BASE + s.logo_url; lg.classList.remove('hidden'); }
       if (s.khqr_url) { const kq = document.getElementById('previewKhqr'); kq.src = s.khqr_url.startsWith('http') ? s.khqr_url : API_BASE + s.khqr_url; kq.classList.remove('hidden'); }
     }
 
@@ -328,6 +299,49 @@
       if (document.getElementById('setKhqrFile').files[0]) fd.append('khqr_file', document.getElementById('setKhqrFile').files[0]);
       await apiFetch('/api/admin/settings', { method: 'POST', body: fd }); toast('បានរក្សាទុកការកំណត់!'); loadData();
     });
+  
+    // NIT TOOLS Red Lightning Canvas Effect
+    (function initLightning() {
+      const canvas = document.getElementById('lightning-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let w = canvas.width = window.innerWidth;
+      let h = canvas.height = window.innerHeight;
+      window.addEventListener('resize', () => { w = canvas.width = window.innerWidth; h = canvas.height = window.innerHeight; });
+      const bolts = [];
+      function spawnBolt() {
+        const x = Math.random() * w;
+        const pts = [{ x, y: 0 }];
+        let cx = x, cy = 0;
+        while (cy < h * (0.45 + Math.random() * 0.45)) {
+          cx += (Math.random() - 0.5) * 70;
+          cy += 18 + Math.random() * 28;
+          pts.push({ x: cx, y: cy });
+        }
+        bolts.push({ pts, alpha: 0.95 });
+      }
+      function drawLightningFrame() {
+        ctx.clearRect(0, 0, w, h);
+        if (Math.random() < 0.035) spawnBolt();
+        for (let i = bolts.length - 1; i >= 0; i--) {
+          const b = bolts[i];
+          ctx.save();
+          ctx.strokeStyle = `rgba(255, 30, 56, ${b.alpha})`;
+          ctx.shadowColor = '#ff1e38';
+          ctx.shadowBlur = 16;
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          b.pts.forEach((pt, idx) => idx === 0 ? ctx.moveTo(pt.x, pt.y) : ctx.lineTo(pt.x, pt.y));
+          ctx.stroke();
+          ctx.restore();
+          b.alpha -= 0.045;
+          if (b.alpha <= 0) bolts.splice(i, 1);
+        }
+        requestAnimationFrame(drawLightningFrame);
+      }
+      drawLightningFrame();
+    })();
+
   </script>
 </body>
 </html>
